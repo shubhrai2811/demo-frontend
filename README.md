@@ -1,36 +1,157 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Nebula - Next.js Demo App
 
-## Getting Started
+A stunning, modern Next.js demo application featuring glassmorphism design, smooth animations, and Docker support.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-14+-black?style=flat-square&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5+-blue?style=flat-square&logo=typescript)
+![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=flat-square&logo=docker)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## ✨ Features
+
+- **Modern Dark Theme** - Sleek dark mode with vibrant accent colors
+- **Glassmorphism Effects** - Beautiful frosted glass UI elements
+- **Animated Backgrounds** - Smooth gradient blob animations
+- **Fully Responsive** - Looks great on all devices
+- **TypeScript** - Full type safety
+- **Docker Ready** - Production-ready containerization
+
+---
+
+## 📋 Prerequisites
+
+Before you begin, ensure you have the following installed:
+
+- **Node.js** 18.17 or later - [Download](https://nodejs.org/)
+- **npm** (comes with Node.js)
+- **Docker** (optional) - [Download](https://www.docker.com/products/docker-desktop/)
+
+---
+
+## 🛠️ Getting Started
+
+### Option 1: Local Development
+
+1. **Clone the repository** (if applicable):
+   ```bash
+   git clone <repository-url>
+   cd demo-app
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **Open your browser**:
+   Navigate to [http://localhost:3000](http://localhost:3000)
+
+The page auto-updates as you edit files.
+
+---
+
+### Option 2: Docker Deployment
+
+1. **Build and run with Docker Compose** (recommended):
+   ```bash
+   docker compose up --build
+   ```
+
+2. **Or build manually with Docker**:
+   ```bash
+   # Build the image
+   docker build -t nebula-app .
+
+   # Run the container
+   docker run -p 3000:3000 nebula-app
+   ```
+
+3. **Open your browser**:
+   Navigate to [http://localhost:3000](http://localhost:3000)
+
+4. **Stop the container**:
+   ```bash
+   docker compose down
+   ```
+
+---
+
+## 📁 Project Structure
+
+```
+demo-app/
+├── src/
+│   ├── app/
+│   │   ├── about/
+│   │   │   └── page.tsx      # About page
+│   │   ├── globals.css       # Global styles & theme
+│   │   ├── layout.tsx        # Root layout
+│   │   └── page.tsx          # Home page
+│   └── components/
+│       └── Navbar.tsx        # Navigation component
+├── public/                   # Static assets
+├── Dockerfile               # Docker configuration
+├── docker-compose.yml       # Docker Compose config
+└── package.json
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🎨 Customization
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Colors & Theme
 
-## Learn More
+Edit `src/app/globals.css` to customize:
 
-To learn more about Next.js, take a look at the following resources:
+```css
+:root {
+  --accent-primary: #6366f1;    /* Primary accent */
+  --accent-secondary: #8b5cf6;  /* Secondary accent */
+  --accent-tertiary: #ec4899;   /* Third accent */
+}
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Adding New Pages
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Create a new folder in `src/app/` with a `page.tsx` file:
 
-## Deploy on Vercel
+```bash
+src/app/contact/page.tsx  →  /contact
+src/app/blog/page.tsx     →  /blog
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📜 Available Scripts
+
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Start development server |
+| `npm run build` | Build for production |
+| `npm run start` | Start production server |
+| `npm run lint` | Run ESLint |
+
+---
+
+## 🐳 Docker Commands
+
+| Command | Description |
+|---------|-------------|
+| `docker compose up --build` | Build and start container |
+| `docker compose up -d` | Start in background |
+| `docker compose down` | Stop container |
+| `docker compose logs -f` | View logs |
+
+---
+
+## 📄 License
+
+MIT License - feel free to use this for your own projects!
+
+---
+
+Built with ❤️ using Next.js
